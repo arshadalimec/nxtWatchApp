@@ -1,0 +1,49 @@
+.trending-card-container {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  border-width: 0px;
+  border-radius: 7px;
+  padding-top: 0px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+.trend-video-details-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  flex-grow: 1;
+  font-size: 13px;
+  font-family: 'Roboto';
+  color: #475569;
+  margin-left: 20px;
+}
+.channel-logo {
+  height: 40px;
+  width: 40px;
+  border-radius: 10px;
+  margin-right: 10px;
+  margin-top: 15px;
+  align-self: flex-start;
+}
+.views-published-container {
+  padding-left: 0px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+.views-li {
+  list-style: none;
+  margin-right: 20px;
+}
+.published-li {
+  list-style: disc;
+  margin-left: 10px;
+}
+.trend-video-thumbnail {
+  width: 40%;
+}
+a {
+  text-decoration: none;
+}

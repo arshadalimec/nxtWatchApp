@@ -1,0 +1,14 @@
+.banner-logo {
+  color: #ff0000;
+  height: 20px;
+  width: 25px;
+}
+.trending-videos-ul-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-left: 0px;
+  list-style: none;
+}

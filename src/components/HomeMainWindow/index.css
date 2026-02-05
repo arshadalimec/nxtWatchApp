@@ -1,0 +1,33 @@
+.close-btn {
+  align-self: flex-start;
+  cursor: pointer;
+  border-width: 0px;
+  background-color: transparent;
+}
+.premium-logo-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+}
+.nxt-watch-logo {
+  width: 12%;
+}
+.get-it-now-btn {
+  height: 30px;
+  width: 110px;
+  background-color: transparent;
+  border-radius: 3px;
+  border-width: 1px;
+  font-family: 'Roboto';
+}
+.home-videos-ul-container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 0px;
+  list-style: none;
+}

@@ -1,0 +1,68 @@
+.video-container {
+  width: 100%;
+}
+hr {
+  height: 1px;
+  width: 100%;
+  margin-top: 15px;
+}
+.views-published-container {
+  padding-left: 0px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  color: #475569;
+}
+.channel-logo {
+  height: 40px;
+  width: 40px;
+  border-radius: 10px;
+  margin-right: 10px;
+  align-self: flex-start;
+  margin-top: 15px;
+}
+.views-li {
+  list-style: none;
+  margin-right: 20px;
+}
+.published-li {
+  list-style: disc;
+  margin-left: 10px;
+}
+.views-save-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.like-save-container {
+  width: 30%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-left: 0px;
+  list-style: none;
+  color: #475569;
+}
+.error-view-image {
+  width: 30%;
+  margin-top: 20px;
+}
+.failure-heading {
+  font-size: 25px;
+}
+.failure-para {
+  font-size: 15px;
+}
+button.active-logo {
+  color: #2563eb;
+}
+
+button.inactive-logo {
+  color: #64748b;
+}
+
+button {
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}

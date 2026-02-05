@@ -1,0 +1,25 @@
+.cancel-button {
+  color: #909090;
+  border-width: 1px;
+  border-color: #94a3b8;
+  height: 30px;
+  width: 110px;
+  cursor: pointer;
+  background-color: transparent;
+  border-radius: 5px;
+}
+.confirm-button {
+  color: #ffffff;
+  border-width: 0px;
+  height: 30px;
+  width: 110px;
+  cursor: pointer;
+  background-color: #3b82f6;
+  border-radius: 5px;
+}
+.buttons-container {
+  display: flex;
+  width: 70%;
+  justify-content: space-between;
+  align-items: center;
+}
